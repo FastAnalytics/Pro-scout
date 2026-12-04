@@ -378,11 +378,11 @@ const SORTERS = {
 function applyFilters(games, params) {
   const q = String(params.q || "").trim().toLowerCase();
 
-  const minCCU = parseBound(params.minCCU || 100);
-  const maxCCU = parseBound(params.maxCCU || 0);
+  const minCCU = parseBound(params.minCCU ?? 0);
+  const maxCCU = parseBound(params.maxCCU ?? 0);
 
-  const minVisits = parseBound(params.minVisits || 900000);
-  const maxVisits = parseBound(params.maxVisits || 0);
+  const minVisits = parseBound(params.minVisits ?? 0);
+  const maxVisits = parseBound(params.maxVisits ?? 0);
 
   return games.filter((g) => {
     const haystack =

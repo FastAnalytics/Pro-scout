@@ -78,14 +78,7 @@ export default function Dashboard() {
   return (
     <div className="grain relative z-0">
       <main className="max-w-[1400px] mx-auto px-6 pt-8 pb-24 relative z-10">
-        <div className="mb-8">
-          <h1 className="text-3xl md:text-4xl font-bold tracking-tight text-white">
-            Roblox <span className="text-orange-400">Game</span> Explorer
-          </h1>
-          <p className="mt-2 text-slate-400 max-w-2xl">
-            Browse the complete live Rolimon&apos;s catalog and use the filters to find games by CCU, visits, genre, and discovery keywords.
-          </p>
-        </div>
+        <h1 className="sr-only">Browse Roblox games</h1>
 
         <StatsBar stats={stats} />
 
